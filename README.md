@@ -175,7 +175,11 @@ A escolha pelo maior recall pode gerar uma carga de falsos alertas inviável. N�
 - [x] Notebook executado integralmente com saídas reais salvas e nenhuma célula com erro.
 - [x] README explica o problema, preparação, comparação, decisão, SHAP e diferenças em relação à aula.
 - [x] CSV original excluído do versionamento.
-- [ ] Publicação e links remotos: conferência final após o envio ao GitHub.
+- [x] Repositório público na conta `theusbiel739`, com nome legível, em minúsculas e sem acentos.
+- [x] 28 arquivos publicados e 31 links da entrega e das referências conferidos com resposta HTTP 200.
+- [x] Notebook remoto idêntico ao validado, com saídas exibidas no GitHub; CSV original ausente.
+
+Validação concluída em 02/12/2026: duas execuções completas, 11 células de código, oito figuras e nenhum erro. A segunda execução reproduziu as mesmas métricas e decisão; as contribuições SHAP também passaram na verificação aditiva.
 
 O envio do link dentro da plataforma DIO será feito pelo autor. Link a submeter: **https://github.com/theusbiel739/deteccao-fraudes-python**.
 
