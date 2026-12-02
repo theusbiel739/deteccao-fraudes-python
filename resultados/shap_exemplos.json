@@ -1,0 +1,24 @@
+[
+  {
+    "exemplo": "fraude",
+    "classe_real": 1,
+    "probabilidade": 0.6676945335274694,
+    "previsao": 1,
+    "limiar": 0.3,
+    "escala_shap": "log-odds",
+    "valor_base": -4.205579232085354,
+    "soma_contribuicoes": 4.90335539025763,
+    "saida_reconstruida": 0.6977761581722763
+  },
+  {
+    "exemplo": "normal",
+    "classe_real": 0,
+    "probabilidade": 0.016486616508491057,
+    "previsao": 0,
+    "limiar": 0.3,
+    "escala_shap": "log-odds",
+    "valor_base": -4.205579232085354,
+    "soma_contribuicoes": 0.11699691739756446,
+    "saida_reconstruida": -4.088582314687789
+  }
+]

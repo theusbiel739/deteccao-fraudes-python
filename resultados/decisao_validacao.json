@@ -1,0 +1,11 @@
+{
+  "modelo": "Regressão logística",
+  "limiar": 0.3,
+  "criterio": "Maior recall na validação; desempate por precisão, F1 e maior limiar.",
+  "hiperparametros": {
+    "modelo__C": 0.1
+  },
+  "recall_validacao": 0.9148936170212766,
+  "precisao_validacao": 0.02652683528685996,
+  "f1_validacao": 0.05155875299760192
+}

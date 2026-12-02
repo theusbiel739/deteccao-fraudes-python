@@ -1,0 +1,89 @@
+{
+  "semente": 42,
+  "python": "3.12.13",
+  "versoes": {
+    "pandas": "3.1.2",
+    "numpy": "2.5.5",
+    "scikit-learn": "1.9.1",
+    "xgboost": "3.4.1",
+    "shap": "0.54.1",
+    "matplotlib": "3.11.2",
+    "seaborn": "0.13.2",
+    "nbformat": "5.11.1",
+    "nbclient": "0.11.0",
+    "ipykernel": "7.4.0"
+  },
+  "auditoria_dados": {
+    "fonte": "https://storage.googleapis.com/download.tensorflow.org/data/creditcard.csv",
+    "sha256": "76274b691b16a6c49d3f159c883398e03ccd6d1ee12d9d8ee38f4b4b98551a89",
+    "linhas_originais": 284807,
+    "fraudes_originais": 492,
+    "ausentes": 0,
+    "duplicatas_removidas": 1081,
+    "linhas_sem_duplicatas": 283726,
+    "fraudes_sem_duplicatas": 473
+  },
+  "tamanhos": {
+    "treino": 170235,
+    "validacao": 56745,
+    "teste": 56746
+  },
+  "fraudes": {
+    "treino": 284,
+    "validacao": 94,
+    "teste": 95
+  },
+  "decisao_antes_do_teste": {
+    "modelo": "Regressão logística",
+    "limiar": 0.3,
+    "criterio": "Maior recall na validação; desempate por precisão, F1 e maior limiar.",
+    "hiperparametros": {
+      "modelo__C": 0.1
+    },
+    "recall_validacao": 0.9148936170212766,
+    "precisao_validacao": 0.02652683528685996,
+    "f1_validacao": 0.05155875299760192
+  },
+  "selo_decisao": "457cc15bc2cb188aea8307dc640084084a5b30aa820d5cad41ff0d67f396f8d0",
+  "melhores_parametros": {
+    "Regressão logística": {
+      "modelo__C": 0.1
+    },
+    "Random Forest": {
+      "modelo__max_depth": 8
+    },
+    "XGBoost": {
+      "modelo__scale_pos_weight": 100
+    }
+  },
+  "resultado_escolhido_teste": {
+    "modelo": "Regressão logística",
+    "limiar": 0.3,
+    "precisao": 0.025382262996941896,
+    "recall": 0.8736842105263158,
+    "f1": 0.049331352154531945,
+    "roc_auc": 0.9617346839234501,
+    "ap": 0.6764939363800742,
+    "pr_auc_trapezoidal": 0.703937594943957,
+    "verdadeiros_negativos": 53464,
+    "falsos_positivos": 3187,
+    "falsos_negativos": 12,
+    "verdadeiros_positivos": 83,
+    "alertas": 3270
+  },
+  "intervalo_recall_wilson_95": [
+    0.7920785988097695,
+    0.9262434580186244
+  ],
+  "principais_atributos_shap": [
+    "V4",
+    "V14",
+    "V10",
+    "V12",
+    "V1"
+  ],
+  "escala_shap": "log-odds",
+  "shap_aditividade_validada": true,
+  "teste_utilizado_para_ajustar": false,
+  "tempo_execucao_segundos": 83.64
+}

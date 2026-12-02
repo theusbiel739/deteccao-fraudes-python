@@ -1,0 +1,14 @@
+# Base original e arquivos temporários de download
+dados/
+*.csv.part
+creditcard.csv
+# Ambientes, caches e credenciais
+.venv/
+venv/
+__pycache__/
+.ipynb_checkpoints/
+.env
+.env.*
+.DS_Store
+*.log
+# Os CSVs agregados de resultados/ fazem parte da entrega.
